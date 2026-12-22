@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CreatorBoost AI - Free YouTube Title, Hashtag & Script Prompt Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 CreatorBoost AI</h1>
+            <p>Generate Viral Titles, Hashtags, Thumbnail Ideas & AI Script Prompts in Seconds!</p>
+        </header>
+
+        <div class="input-box">
+            <input type="text" id="topicInput" placeholder="Enter your video topic (e.g., Space Mysteries, Weight Loss)...">
+            <button onclick="generateAll()">Generate Now ✨</button>
+        </div>
+
+        <div id="results" class="results-area hidden">
+            <div class="card">
+                <h3>🔥 Viral Video Titles</h3>
+                <ul id="titlesList"></ul>
+            </div>
+
+            <div class="card">
+                <h3>#️⃣ Trending Hashtags</h3>
+                <p id="hashtagsText" class="copy-box"></p>
+                <button class="copy-btn" onclick="copyText('hashtagsText')">Copy Hashtags</button>
+            </div>
+
+            <div class="card">
+                <h3>🖼️ Thumbnail Text Ideas</h3>
+                <ul id="thumbnailList"></ul>
+            </div>
+
+            <div class="card">
+                <h3>🤖 AI Script Prompt (Paste in ChatGPT/Gemini)</h3>
+                <p id="promptText" class="copy-box"></p>
+                <button class="copy-btn" onclick="copyText('promptText')">Copy Prompt</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
